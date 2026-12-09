@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" width="440" height="440" role="img" aria-label="قطرة مياه بمراحل ترشيح">
+  <defs>
+    <linearGradient id="drop" x1="0.15" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#6FDBE4"/>
+      <stop offset="0.5" stop-color="#18A6B6"/>
+      <stop offset="1" stop-color="#0A6472"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C6F0F3" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#C6F0F3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="220" cy="214" r="198" fill="url(#glow)"/>
+  <circle cx="220" cy="214" r="178" fill="none" stroke="#CFEBEC" stroke-width="1.4"/>
+  <circle cx="220" cy="214" r="158" fill="none" stroke="#E4F4F4" stroke-width="1.4"/>
+
+  <ellipse cx="220" cy="378" rx="118" ry="15" fill="none" stroke="#9FDDE2" stroke-width="2" opacity=".75"/>
+  <ellipse cx="220" cy="378" rx="78" ry="9" fill="none" stroke="#9FDDE2" stroke-width="2" opacity=".45"/>
+
+  <path d="M220 46c0 0 110 122 110 194a110 110 0 0 1-220 0C110 168 220 46 220 46Z" fill="url(#drop)"/>
+  <path d="M220 70c0 0 90 103 90 170a90 90 0 0 1-180 0c0-67 90-170 90-170Z" fill="url(#sheen)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity=".34" stroke-width="3" stroke-linecap="round">
+    <line x1="176" y1="206" x2="264" y2="206"/>
+    <line x1="168" y1="242" x2="272" y2="242"/>
+    <line x1="182" y1="278" x2="258" y2="278"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity=".6">
+    <circle cx="176" cy="206" r="4"/><circle cx="264" cy="206" r="4"/>
+    <circle cx="168" cy="242" r="4"/><circle cx="272" cy="242" r="4"/>
+    <circle cx="182" cy="278" r="4"/><circle cx="258" cy="278" r="4"/>
+  </g>
+
+  <ellipse cx="178" cy="176" rx="20" ry="34" fill="#FFFFFF" opacity=".26" transform="rotate(-20 178 176)"/>
+  <circle cx="258" cy="300" r="6.5" fill="#FFFFFF" opacity=".3"/>
+
+  <circle cx="86" cy="120" r="9" fill="#B9E9EC" opacity=".85"/>
+  <circle cx="352" cy="96" r="6" fill="#B9E9EC" opacity=".7"/>
+  <circle cx="368" cy="286" r="11" fill="#B9E9EC" opacity=".55"/>
+  <circle cx="66" cy="300" r="5" fill="#B9E9EC" opacity=".8"/>
+</svg>
