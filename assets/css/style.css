@@ -268,6 +268,61 @@ a:hover{text-decoration:underline}
   .cart-box{grid-template-columns:1.5fr 1fr auto;align-items:center;gap:1.5rem}
 }
 
+/* ---------- جاليري البراندات ---------- */
+.brands-block{margin-top:1.5rem}
+.brands-head h3{font-size:1.05rem;margin-bottom:.15rem}
+.brands-head p{color:var(--ink-2);font-size:.92rem;margin:0 0 .85rem}
+.brands-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.brand-card{
+  display:flex;flex-direction:column;height:100%;color:var(--ink);
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow);text-decoration:none;
+  transition:transform .15s ease, border-color .15s ease;
+}
+.brand-card:hover,.brand-card:focus-visible{transform:translateY(-2px);border-color:var(--mint-2);text-decoration:none}
+.brand-card img{
+  width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;
+  background:#EDF4F4;display:block;
+}
+.bc-body{display:flex;flex-direction:column;gap:.12rem;padding:.6rem .7rem .7rem;border-top:1px solid var(--line)}
+.bc-body strong{font-size:.95rem;font-weight:800}
+.bc-body small{font-size:.75rem;color:var(--ink-3);line-height:1.55}
+@media (min-width:820px){
+  .brands-grid{grid-template-columns:repeat(4,1fr);gap:.9rem}
+}
+
+/* ---------- من شغلنا ---------- */
+.work-in{display:grid;gap:1.5rem}
+.work-photo{
+  margin:0;max-width:460px;justify-self:center;width:100%;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.work-photo img{width:100%;height:auto;display:block}
+.work-photo figcaption{
+  padding:.8rem 1rem;border-top:1px solid var(--line);background:var(--sand);
+  font-size:.84rem;color:var(--ink-3);line-height:1.65;
+}
+.work-copy h2{font-size:clamp(1.35rem,4.6vw,2.05rem)}
+.work-copy p{color:var(--ink-2);max-width:34rem}
+.work-copy .btn{margin-top:.4rem}
+@media (min-width:820px){
+  .work-in{grid-template-columns:.9fr 1fr;gap:2.75rem;align-items:center}
+  .work-photo{justify-self:end}
+}
+
+/* ---------- رسمة النظام ---------- */
+.fig{
+  margin:1.5rem auto 0;max-width:560px;width:100%;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+}
+.fig h3{text-align:center;font-size:1rem;margin-bottom:.8rem}
+.fig img{width:100%;height:auto;display:block;border-radius:10px;background:#fff}
+.fig figcaption{
+  margin-top:.85rem;font-size:.84rem;color:var(--ink-3);line-height:1.75;
+}
+
 /* ---------- ليه روزيتا ---------- */
 .why-list{
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);
